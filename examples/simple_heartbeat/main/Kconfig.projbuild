@@ -1,0 +1,37 @@
+menu "Example Configuration"
+
+
+    config EXAMPLE_PORT
+        int "Port"
+        range 0 65535
+        default 3333
+        help
+            Local port the example server will listen on.
+
+    config EXAMPLE_WIFI_SSID
+        string "Wi-Fi SSID"
+        default "MAVLINK"
+        help
+            SSID of the Wi-Fi network to use.
+
+    config EXAMPLE_WIFI_PASSWORD
+        string "Wi-Fi Password"
+        default "12345678"
+        help
+            Password for the Wi-Fi network (leave empty for open networks).
+
+    config EXAMPLE_WIFI_CHANNEL
+        int "Wi-Fi Channel"
+        range 1 14
+        default 6
+        help
+            Wi-Fi channel to use.
+
+    config EXAMPLE_MAX_CLIENTS
+        int "Max client connections"
+        range 1 32
+        default 4
+        help
+            Maximum simultaneous client connections allowed.
+
+endmenu

@@ -1,0 +1,72 @@
+menu "MAVLink Protocol Selection"
+
+choice
+    prompt "Select MAVLink Protocol"
+    default MAVLINK_ARDUCOPILOTMEGA
+    help
+        Choose the MAVLink protocol variant to use.
+        This determines which MAVLink headers will be included.
+
+config MAVLINK_ARDUCOPILOTMEGA
+    bool "ardupilotmega"
+
+config MAVLINK_ALL
+    bool "all"
+
+config MAVLINK_ASLUAV
+    bool "ASLUAV"
+
+config MAVLINK_AVSSUAS
+    bool "AVSSUAS"
+
+config MAVLINK_COMMON
+    bool "common"
+
+config MAVLINK_CSAIRLINK
+    bool "csAirLink"
+
+config MAVLINK_CUBEPILOT
+    bool "cubepilot"
+
+config MAVLINK_DEVELOPMENT
+    bool "development"
+
+config MAVLINK_ICAROUS
+    bool "icarous"
+
+config MAVLINK_LOWEHEISER
+    bool "loweheiser"
+
+config MAVLINK_MARSH
+    bool "marsh"
+
+config MAVLINK_MATRIXPILOT
+    bool "matrixpilot"
+
+config MAVLINK_MINIMAL
+    bool "minimal"
+
+config MAVLINK_PAPARAZZI
+    bool "paparazzi"
+
+config MAVLINK_PYTHON_ARRAY_TEST
+    bool "python_array_test"
+
+config MAVLINK_STANDARD
+    bool "standard"
+
+config MAVLINK_STORM32
+    bool "storm32"
+
+config MAVLINK_TEST
+    bool "test"
+
+config MAVLINK_UALBERTA
+    bool "ualberta"
+
+config MAVLINK_UAVIONIX
+    bool "uAvionix"
+
+endchoice
+
+endmenu
